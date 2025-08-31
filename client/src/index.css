@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+*{
+    box-sizing: border-box;
+
+}
+ 
+
+   
+@font-face {
+    font-family: 'Arabetics Latte Regular';
+    src: url('./assets/fonts/Arabetics Latte Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+  }
